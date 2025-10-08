@@ -1,0 +1,8 @@
+*.class
+*.metadata
+*.sonarlint
+
+# IntelliJ IDEA project files
+.idea/
+*.iml
+out/
